@@ -1,8 +1,13 @@
-# 雁荡山 · 温州
+# 雁荡山 · 温州 ｜ Yandang Mountains
 
-[浏览器游览](https://ironadd.github.io/yandangshan-3d/)　·　[下载 Blender 与 GLB 模型包](https://github.com/ironadd/yandangshan-3d/releases/latest/download/yandangshan-3d-models.zip)　·　[版本记录](https://github.com/ironadd/yandangshan-3d/releases)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/yandangshan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/yandangshan-3d/releases/latest/download/yandangshan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![连云嶂与大龙湫飞瀑](docs/preview.jpg)
+在听瀑台看大龙湫水雾，切到月夜穿过灵峰合掌进入观音洞。<br>
+[Stand on the viewing platform](https://ironadd.github.io/yandangshan-3d/#mist) beneath Dalongqiu Falls to see the stream break into mist. Switch to moonlight and follow the gap between the peaks into Guanyin Cave.
+
+[![连云嶂与大龙湫飞瀑](docs/preview.jpg)](https://ironadd.github.io/yandangshan-3d/)
+
+[版本记录](https://github.com/ironadd/yandangshan-3d/releases)
 
 先从连云嶂外看整道瀑布，再走到 [听瀑台](https://ironadd.github.io/yandangshan-3d/#mist) 看水丝散成雾。另一头的 [灵峰合掌](https://ironadd.github.io/yandangshan-3d/#palms) 可以切换为月夜，沿峰隙走进观音洞。中间的 [灵岩寺](https://ironadd.github.io/yandangshan-3d/#temple) 背靠屏霞嶂，寺前的石径另有一条支线，通往小龙湫和卧龙谷。
 
@@ -72,3 +77,21 @@ python tools/stone.py
 项目由 AI 辅助编程与建模，原创代码、程序纹理和原创几何采用 [MIT](LICENSE)。[Three.js](public/THREE-LICENSE.txt) 保留原许可。高程及相关衍生成果单独适用 [Copernicus 数据条款、署名及免责说明](public/DATA.txt)，再分发相关地形和模型时须一并保留。
 
 produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/changbaishan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/changbaishan.webp" alt="长白山 · Changbai Mountain"><br><strong>长白山</strong><br><sub>Changbai Mountain</sub></a><br><a href="https://github.com/ironadd/changbaishan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/sanqingshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/sanqingshan.webp" alt="三清山 · Mount Sanqing"><br><strong>三清山</strong><br><sub>Mount Sanqing</sub></a><br><a href="https://github.com/ironadd/sanqingshan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/putuoshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/putuoshan.webp" alt="普陀山 · Mount Putuo"><br><strong>普陀山</strong><br><sub>Mount Putuo</sub></a><br><a href="https://github.com/ironadd/putuoshan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
